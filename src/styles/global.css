@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #6C63FF;
+  --color-brand-dark: #5A52E0;
+  --color-brand-light: #8B85FF;
+  --color-accent: #FF6584;
+  --color-surface: #0F0F1A;
+  --color-surface-2: #1A1A2E;
+  --color-surface-3: #252540;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #0F0F1A;
+    color: #E8E8F0;
+    font-family: var(--font-sans);
+  }
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    background: linear-gradient(135deg, #6C63FF 0%, #FF6584 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gradient-bg {
+    background: linear-gradient(135deg, #6C63FF 0%, #FF6584 100%);
+  }
+  .glow {
+    box-shadow: 0 0 40px rgba(108, 99, 255, 0.3);
+  }
+  .glow-sm {
+    box-shadow: 0 0 20px rgba(108, 99, 255, 0.2);
+  }
+  .card-border {
+    border: 1px solid rgba(108, 99, 255, 0.15);
+  }
+  .card-hover:hover {
+    border-color: rgba(108, 99, 255, 0.4);
+    transform: translateY(-4px);
+    transition: all 0.3s ease;
+  }
+}
